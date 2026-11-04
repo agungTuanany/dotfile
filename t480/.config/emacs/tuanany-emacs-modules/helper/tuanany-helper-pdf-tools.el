@@ -48,6 +48,7 @@
   ;; (setq pdf-view-midnight-colors '("#FFFFFF" . "#000000")) ;; white text on black
   :hook
   (pdf-view-mode . pdf-view-midnight-minor-mode)
+  (pdf-view-mode . pdf-links-minor-mode)
   )
 
 (use-package pdf-view-restore

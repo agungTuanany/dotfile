@@ -97,7 +97,7 @@
 
 ;; Store recent-file history in the state directory.
 (setopt recentf-save-file
-        (expand-filename "recentf" tuanany/etc-directory))
+        (expand-file-name "recentf" tuanany/etc-directory))
 
 (recentf-mode 1)
 

@@ -107,6 +107,7 @@
                 term-mode-hook
                 text-mode-hook
                 helpful-mode-hook
+                pdf-view-mode-hook
                 messages-buffer-mode-hook))
   (add-hook mode
             (lambda ()

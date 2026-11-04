@@ -67,7 +67,4 @@
 (require 'tuanany-languages)
 (require 'tuanany-helper)
 
-;; (message "display-line-numbers-type = %S"
-;;          display-line-numbers-type)
-
 ;;; init.el ends here
