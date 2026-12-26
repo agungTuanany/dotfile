@@ -45,6 +45,7 @@
 (require 'tuanany-tools-shell)
 (require 'tuanany-tools-skewer)
 (require 'tuanany-tools-tree-sitter)
+(require 'tuanany-tools-gptel)
 ;; (require 'tuanany-tools-browse-url)
 ;; (require 'tuanany-tools-evil)
 ;; (require 'tuanany-tools-eww)
