@@ -67,9 +67,13 @@
   (setq shell-font-lock-keywords
         '(("[ \t]\\([+-][^ \t\n]+\\)" 1 font-lock-builtin-face)
           ("^[^ \t\n]+:.*" . font-lock-string-face)
-          ("^\\[[1-9][0-9]*\\]" . font-lock-constant-face)))
+          ("^\\[[1-9][0-9]*\\]" . font-lock-constant-face))))
 
-  )
+(use-package coterm
+  :ensure t
+  :config
+  (coterm-mode 1)
+  :hook (shell-mode .coterm-mode))
 
 (provide 'tuanany-tools-shell)
 ;;; tuanany-tools-shell.el ends here
