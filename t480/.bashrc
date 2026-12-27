@@ -188,3 +188,20 @@ export PATH="$HOME/.local/bin/:$PATH"
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+##########################################################
+# llama-cpp
+##########################################################
+
+# for llama-server models that shows for deepseek-harness
+export LLAMA_ARG_MODELS_DIR=/home/daunjrk/AI/models
+export LLAMA_CPP_API_KEY=local
+
+# run llama-server with Qwen3 models
+alias llama-qwen "llama-server -m /home/daunjrk/AI/models/Qwen_Qwen3-4B-Q4_K_M.gguf \
+  --alias Qwen_Qwen3-4B-Q4_K_M \
+  --host 127.0.0.1 --port 8081 \
+  --jinja -c 32768 -t 4"
+
+# run clojure-middle-server
+alias clj-middle-server -M /home/daunjrk/AI/middle-server.clj
