@@ -76,7 +76,7 @@
     (list :name "Embark Action"
           :category 'command
           :items (lambda ()
-                   (when-let ((act (embark--action-target)))
+                   (when-let* ((act (embark--action-target)))
                      (embark--action-bindings act))))))
 
 (provide 'tuanany-completion-embark)

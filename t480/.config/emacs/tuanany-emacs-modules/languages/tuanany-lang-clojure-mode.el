@@ -77,7 +77,7 @@
 
   (defun tuanany-cider-print-eval-result-in-repl (result)
     "Insert RESULT into the *cider-repl* buffer, like native REPL output."
-    (when-let ((repl (cider-current-repl 'clj)))
+    (when-let* ((repl (cider-current-repl 'clj)))
       (with-current-buffer repl
         (goto-char (point-max))
         (insert (format "\n;; => %s\n" result))
